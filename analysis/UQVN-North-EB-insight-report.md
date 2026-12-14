@@ -6,7 +6,7 @@ Ngày: 2026-12-14. Data: `full/full-raw.csv` (350 bình luận, commit 8d86324),
 1. **Vấn đề chính ở miền Bắc là UNIQLO không có mặt trong lựa chọn của ứng viên, chưa phải ứng viên chê UNIQLO.** 100 bình luận miền Bắc từ group việc làm, Voz và review site (nguồn không do UNIQLO sở hữu) có **0** lần nhắc UNIQLO. Ứng viên Bắc nhắc Circle K, AEON, Big C, Highlands, KCN, Grab.
 2. **Nội dung tuyển dụng của UNIQLO gần như không nói chuyện với miền Bắc.** 48 post tuyển dụng: 24 không nêu địa điểm nào, 10 chỉ ghi "toàn quốc". Chỉ 1 post nêu tên một store cụ thể ở Hà Nội (Hoàn Kiếm, chung với store HCM), và các post nhắc Hà Nội đều có 0-8 comment, trừ 1 post toàn quốc 25 comment. Ngược lại, post gắn store cụ thể ở tỉnh mới mở (Thanh Hóa 372 comment, Hạ Long 177, Đà Nẵng 89) chiếm 74% tổng comment của 48 post. Lưu ý: hiệu ứng store mới khai trương có thể làm số comment của các post này cao hơn.
 3. **Offer của UNIQLO mạnh hơn mặt bằng việc làm miền Bắc nhưng không được nói ra.** PT 45k/giờ, gần gấp đôi Circle K 23k/giờ và WinMart+ 20k/giờ theo dân Voz Hà Nội. Lương KCN 10-20tr chỉ đạt khi làm 10-12h/ngày, và người trẻ Hải Phòng được mô tả là từ chối tăng ca.
-4. **Phễu tuyển đang rò rỉ ở khâu phản hồi** (toàn quốc, không riêng Bắc): 24 comment hỏi "nộp form chưa nhận email / bao lâu có kết quả", 5 comment báo link lỗi.
+4. **Phễu tuyển đang rò rỉ ở khâu phản hồi** (toàn quốc, không riêng Bắc): 24 comment hỏi "nộp form chưa nhận email / bao lâu có kết quả", 3 comment báo link lỗi, 1 hỏi vì sao link toàn tiếng Anh.
 5. **Điều kiện tuyển bị hiểu sai hoặc mơ hồ** (bằng cấp, tóc/hình xăm/ngoại hình, ngoại ngữ, số giờ part-time tối thiểu, làm Tết): 32 bình luận về UNIQLO.
 
 ## 1. Data và giới hạn - đọc trước khi dùng số
